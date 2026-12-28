@@ -1,8 +1,8 @@
-*{
+* {
     margin: 0;
+    padding: 0;
+    box-sizing: border-box;
     font-family: Arial;
-    border: border-box;
-
 }
 .navbar{
     height: 60px;
@@ -242,4 +242,256 @@ ul p{
 .copyright{
     padding-top: 5px;
 }
+
+/* TABLET RESPONSIVE DESIGN */
+
+
+@media (min-width: 601px) and (max-width: 1024px) {
+
+    /* Navbar */
+    .navbar {
+        padding: 0 10px;
+        gap: 10px;
+    }
+
+    .nav-address,
+    .nav-return {
+        display: none;
+    }
+
+    .nav-search {
+        width: auto;
+        flex: 1;
+        min-width: 180px;
+    }
+
+    /* Panel */
+    .panel-ops {
+        width: auto;
+        flex: 1;
+        text-align: center;
+    }
+
+    .panel-ops p {
+        margin-left: 8px;
+    }
+
+    .panel-deals {
+        font-size: 0.8rem;
+    }
+
+    /* Hero */
+    .hero-section {
+        height: 280px;
+        background-position: center;
+    }
+
+    .hero-message {
+        width: 90%;
+        height: auto;
+        min-height: 40px;
+        padding: 10px;
+        flex-wrap: wrap;
+        text-align: center;
+    }
+
+    /* Shop section */
+    .shop-section {
+        gap: 10px;
+        padding: 10px;
+    }
+
+    .box {
+        width: 48%;
+        height: auto;
+        padding: 15px;
+    }
+
+    .box-img {
+        height: 250px;
+        background-position: center;
+    }
+
+    /* Footer */
+    .foot-panel2 {
+        height: auto;
+        flex-wrap: wrap;
+        padding: 20px;
+        gap: 20px;
+    }
+
+    .foot-panel2 ul {
+        width: 40%;
+    }
+
+    .foot-panel4 {
+        height: auto;
+        padding-bottom: 15px;
+    }
+}
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+
+    /* Navbar */
+    .navbar {
+        height: auto;
+        min-height: 60px;
+        flex-wrap: wrap;
+        padding: 10px;
+        gap: 10px;
+        justify-content: space-between;
+    }
+
+    .nav-address,
+    .nav-return {
+        display: none;
+    }
+
+    .nav-logo {
+        width: 85px;
+    }
+
+    .nav-signin {
+        font-size: 12px;
+    }
+
+    .nav-cart {
+        font-size: 12px;
+    }
+
+    .nav-cart i {
+        font-size: 22px;
+    }
+
+    .nav-search {
+        order: 6;
+        width: 100%;
+        flex: none;
+        height: 40px;
+    }
+
+    .search-input {
+        min-width: 0;
+    }
+
+    /* Panel */
+    .panel {
+        height: 40px;
+        padding: 0 10px;
+        justify-content: flex-start;
+        gap: 15px;
+    }
+
+    .panel-all {
+        flex-shrink: 0;
+    }
+
+    .panel-ops {
+        width: auto;
+        flex: 1;
+        display: flex;
+        gap: 15px;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    .panel-ops p {
+        margin-left: 0;
+    }
+
+    .panel-deals {
+        display: none;
+    }
+
+    /* Hero section */
+    .hero-section {
+        height: 180px;
+        background-position: center;
+    }
+
+    .hero-message {
+        display: block;
+        width: 95%;
+        height: auto;
+        padding: 10px;
+        margin-bottom: 10px;
+        font-size: 11px;
+        text-align: center;
+    }
+
+    /* Shop section */
+    .shop-section {
+        padding: 5px;
+        gap: 10px;
+    }
+
+    .box {
+        width: 100%;
+        height: auto;
+        padding: 15px;
+        margin-top: 5px;
+    }
+
+    .box-content {
+        margin: 0;
+    }
+
+    .box-content h2 {
+        font-size: 18px;
+    }
+
+    .box-img {
+        height: 250px;
+        background-position: center;
+    }
+
+    /* Footer */
+    .foot-panel2 {
+        height: auto;
+        flex-wrap: wrap;
+        padding: 20px 10px;
+        gap: 20px;
+    }
+
+    .foot-panel2 ul {
+        width: 45%;
+        margin-top: 10px;
+    }
+
+    .foot-panel2 pre {
+        white-space: normal;
+    }
+
+    .foot-panel2 ul a {
+        font-size: 12px;
+    }
+
+    .foot-panel3 {
+        height: 70px;
+    }
+
+    .foot-panel4 {
+        height: auto;
+        padding: 15px 5px;
+    }
+
+    .pages {
+        padding-top: 10px;
+    }
+
+    .copyright {
+        padding: 10px 5px;
+        font-size: 10px;
+    }
+}
+
+
+
+
+
+
+
+
 
